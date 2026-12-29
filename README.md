@@ -8,6 +8,18 @@
 
 全功能实测（语音查价、同音纠错、输条码、管理员加新品、全功能对话）：[docs/demo.mp4](docs/demo.mp4)
 
+## 截图
+
+| 首页待机 | 语音查价结果 |
+|---|---|
+| ![首页待机](docs/screenshots/home.jpg) | ![语音查价结果](docs/screenshots/price-result.jpg) |
+| 喊一声「你好小易」，或输入商品条码后6位 | 说出商品名，价格大字显示 |
+
+| 多商品匹配列表 | 输条码后6位 |
+|---|---|
+| ![多商品匹配列表](docs/screenshots/match-list.jpg) | ![输条码后6位](docs/screenshots/barcode-input.jpg) |
+| 匹配到多件时列表点选，同音误识也能纠错 | 输入条码最后六个数字，输满自动查询 |
+
 ## 硬件
 
 - 微雪 ESP32-S3-Touch-LCD-7C-BOX（7 英寸 800×480 触摸屏，自带麦克风和双喇叭，USB 供电）
