@@ -6,7 +6,11 @@
 
 ## 演示视频
 
-全功能实测（语音查价、同音纠错、输条码、管理员加新品、全功能对话）：[docs/demo.mp4](docs/demo.mp4)
+全功能实测（语音查价、同音纠错、输条码、管理员加新品、全功能对话）：
+
+https://github.com/user-attachments/assets/85b2e2fd-a4e5-48d9-909f-120c1944c674
+
+高清版下载：[docs/demo.mp4](docs/demo.mp4)
 
 ## 截图
 
