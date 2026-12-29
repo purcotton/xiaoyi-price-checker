@@ -1,0 +1,28 @@
+tmp/
+components/
+managed_components/
+build/
+dist/
+.vscode/
+.devcontainer/
+sdkconfig.old
+sdkconfig
+dependencies.lock
+.env
+releases/
+main/assets/lang_config.h
+main/mmap_generate_emoji.h
+.DS_Store
+.cache
+*.pyc
+*.bin
+mmap_generate_*.h
+.clangd
+
+# Local store credentials
+/main/boards/common/xiaoyi_site_config.h
+
+# Xiaoyi local store data: never commit real prices or credentials
+# (price_db.tsv in this repo is sample data only; replace locally, do not commit)
+/main/boards/common/xiaoyi_site_config.h
+*.bin
